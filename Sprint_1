@@ -1,0 +1,78 @@
+# 1. Introdução
+Este trabalho apresenta a proposta de desenvolvimento de um sistema web para apoio à gestão
+de Recursos Humanos, com foco no acompanhamento de informações trabalhistas e no
+monitoramento do bem-estar dentro da empresa.
+
+# 1.1 Contextualização
+Atualmente, as empresas estão cada vez mais utilizando sistemas digitais para organizar seus
+processos internos. A tecnologia ajuda a reduzir erros, economizar tempo e melhorar a
+organização das informações.
+Na área de Recursos Humanos (RH), muitos processos ainda são feitos por planilhas ou sistemas
+separados, o que pode dificultar o controle das informações. Além disso, o bem-estar dos
+funcionários tem se tornado um fator importante para o bom funcionamento da empresa, já que
+colaboradores satisfeitos tendem a ser mais produtivos.
+Vendo esse problema, percebemos que é necessário um sistema que ajude tanto na organização
+das informações de RH, quanto no acompanhamento na satisfação dos funcionários na empresa.
+
+# 1.2 Problema
+Muitas empresas (principalmente de menor porte) não possuem uma ferramenta centralizada
+para gerenciar informações como salário, benefícios e comunicação entre funcionários e o setor
+de RH.
+Além disso, normalmente não existe um sistema estruturado para que o funcionário possa
+expressar como está se sentindo no dia a dia ou relatar problemas de forma simples e organizada.
+Isso pode dificultar a identificação de insatisfações e problemas internos.
+Portanto, o problema que este trabalho busca resolver é: como desenvolver um sistema web
+capaz de organizar informações de RH e acompanhar o bem-estar dos funcionários de forma
+prática e acessível?
+
+# 1.3 Objetivo Geral
+Desenvolver um sistema web para auxiliar o setor de Recursos Humanos na organização de
+informações dos funcionários e no acompanhamento do seu bem-estar dentro da empresa.
+
+# 1.3.1 Objetivos Específicos
+- Criar uma área onde o funcionário possa visualizar informações como salário e benefícios.
+- Desenvolver um sistema de registro diário de humor para que o funcionário possa indicar
+como está se sentindo.
+- Implementar um sistema de abertura de tickets para que o funcionário possa se
+comunicar com o RH.
+- Permitir que o RH visualize e acompanhe os registros feitos pelos funcionários.
+
+# 1.4 Justificativas
+O desenvolvimento deste sistema é importante porque ajuda a organizar melhor os processos
+do setor de RH e facilita a comunicação entre empresa e funcionário.
+Além disso, acompanhar o humor e o nível de satisfação dos colaboradores pode ajudar a
+identificar problemas antes que se tornem maiores, contribuindo para um ambiente de trabalho
+mais saudável.
+O sistema também contribui para a modernização da empresa, tornando os processos mais
+organizados e digitais.
+
+# 2. Participantes do Processo
+## 2.1 Funcionário
+### Perfil:
+- Adultos de diferentes idades.
+- Diferentes níveis de escolaridade.
+- Conhecimento básico de informática.
+### Papel no Sistema:
+- Visualizar salário e benefícios.
+- Registrar diariamente seu humor.
+- Abrir tickets para falar com o RH.
+- Acompanhar suas solicitações.
+## 2.2 Profissional de RH
+### Perfil:
+- Profissional responsável pela gestão de pessoas na empresa.
+- Conhecimento básico ou intermediário em sistemas administrativos.
+### Papel no sistema:
+- Gerenciar informações dos funcionários.
+- Visualizar registros de humor e relatórios gerais.
+- Responder e acompanhar tickets abertos.
+- Utilizar as informações para melhorar o ambiente organizacional.
+- Gerenciar parte salarial/financeira dos funcionários.
+## 2.3 Empresa Contratante
+### Perfil:
+- Organização de pequeno ou médio porte.
+- Possui setor de Recursos Humanos estruturado ou em crescimento.
+- Busca modernizar seus processos internos.
+### Papel no processo: 
+- Adquirir e implementar o sistema.
+- Definir políticas internas relacionadas ao uso da ferramenta.
+- Utilizar os relatórios gerados para tomada de decisões estratégicas.
